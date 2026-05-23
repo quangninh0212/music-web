@@ -1,7 +1,7 @@
 import { CardItem } from "@/app/components/Card/CardItem";
 import { Title } from "@/app/components/Title/Title";
 import { dbFirebase } from "@/app/firebaseConfig";
-import { onValue, ref } from "@firebase/database";
+import { get, ref } from "firebase/database";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   description: "Trang danh sách ca sĩ của Music Web, nơi bạn có thể khám phá và tìm kiếm các ca sĩ yêu thích của mình.",
 };
 
-export default function SingersPage() {
+export default async function SingersPage() {
   const dataSection1: any[] = [];
-  const singerRef = ref(dbFirebase, '/singers/');
-  onValue(singerRef, (items) => {
-    items.forEach(item => {
+  const singerSnapshot = await get(ref(dbFirebase, '/singers/'));
+  if (singerSnapshot.exists()) {
+    singerSnapshot.forEach(item => {
       const key = item.key;
       const data = item.val();
       dataSection1.push({
@@ -22,9 +22,9 @@ export default function SingersPage() {
         title: data.title,
         description: data.description,
         link: `/singers/${key}`
-      })
+      });
     });
-  });
+  }
 
   return (
     <>

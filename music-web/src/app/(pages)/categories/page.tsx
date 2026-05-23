@@ -1,7 +1,7 @@
 import { CardItem } from "@/app/components/Card/CardItem";
 import { Title } from "@/app/components/Title/Title";
 import { dbFirebase } from "@/app/firebaseConfig";
-import { onValue, ref } from "@firebase/database";
+import { get, ref } from "firebase/database";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   description: "Trang danh mục bài hát của Music Web, nơi bạn có thể khám phá và tìm kiếm các bài hát theo thể loại, nghệ sĩ, hoặc album yêu thích của mình.",
 };
 
-export default function CategoryPage() {
+export default async function CategoryPage() {
   const dataFinal: any[] = [];
-  const categoryRef = ref(dbFirebase, '/categories/');
-  onValue(categoryRef, (items) => {
-    items.forEach(item => {
+  const categorySnapshot = await get(ref(dbFirebase, '/categories/'));
+  if (categorySnapshot.exists()) {
+    categorySnapshot.forEach(item => {
       const key = item.key;
       const data = item.val();
       dataFinal.push({
@@ -24,7 +24,7 @@ export default function CategoryPage() {
         link: `/categories/${key}`
       });
     });
-  });
+  }
 
   return (
     <>

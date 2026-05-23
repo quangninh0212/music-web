@@ -2,7 +2,7 @@ import { CardItem } from "@/app/components/Card/CardItem";
 import { SongItem } from "@/app/components/Song/SongItem";
 import { Title } from "@/app/components/Title/Title";
 import { dbFirebase } from "@/app/firebaseConfig";
-import { onValue, ref } from "firebase/database";
+import { get, ref } from "firebase/database";
 import { Metadata } from "next";
 
 
@@ -11,46 +11,54 @@ export const metadata: Metadata = {
   description: "Trang chủ của ứng dụng âm nhạc",
 };
 
-export default function HomePage() {
+export default async function HomePage() {
 
   // Section 1: Nghe nhiều
   const dataSection1: any[] = [];
-  const songRef = ref(dbFirebase, '/songs/');
-  onValue(songRef, (items) => {
-    items.forEach(item => {
-      const key = item.key;
-      const data = item.val();
-      if (dataSection1.length < 3) {
-        let singer = "";
-        for (const singerId of data.singerId) {
-            onValue(ref(dbFirebase, '/singers/' + singerId), (itemSinger) => {
-              const dataSinger = itemSinger.val();
-              singer += dataSinger.title + ", ";
-            })
-        }
-        singer = singer.slice(0, -2);
-
-        dataSection1.push({
-          id: key,
-          image: data.image,
-          title: data.title,
-          singer: singer,
-          listen: data.listen,
-          link: `/song/${key}`,
-          linkSinger: `/singers/${data.singerId[0]}`,
-          audio: data.audio,
-          wishlist: data.wishlist
-        })
-      }
+  const songSnapshot = await get(ref(dbFirebase, '/songs/'));
+  if (songSnapshot.exists()) {
+    const songs: any[] = [];
+    songSnapshot.forEach(item => {
+      songs.push({ key: item.key, data: item.val() });
     });
-  });
+
+    for (const item of songs) {
+      if (dataSection1.length >= 3) break;
+      const key = item.key;
+      const data = item.data;
+
+      let singer = "";
+      if (data.singerId && Array.isArray(data.singerId)) {
+        for (const singerId of data.singerId) {
+          const singerSnapshot = await get(ref(dbFirebase, '/singers/' + singerId));
+          if (singerSnapshot.exists()) {
+            const dataSinger = singerSnapshot.val();
+            singer += dataSinger.title + ", ";
+          }
+        }
+      }
+      singer = singer.slice(0, -2);
+
+      dataSection1.push({
+        id: key,
+        image: data.image,
+        title: data.title,
+        singer: singer,
+        listen: data.listen,
+        link: `/song/${key}`,
+        linkSinger: `/singers/${data.singerId ? data.singerId[0] : ""}`,
+        audio: data.audio,
+        wishlist: data.wishlist
+      });
+    }
+  }
   // End Section 1
   
   // Section 2: Danh mục nổi bật
   const dataSection2: any[] = [];
-  const categoryRef = ref(dbFirebase, '/categories/');
-  onValue(categoryRef, (items) => {
-    items.forEach(item => {
+  const categorySnapshot = await get(ref(dbFirebase, '/categories/'));
+  if (categorySnapshot.exists()) {
+    categorySnapshot.forEach(item => {
       const key = item.key;
       const data = item.val();
       if (dataSection2.length < 5) {
@@ -60,17 +68,17 @@ export default function HomePage() {
           title: data.title,
           description: data.description,
           link: `/categories/${key}`
-        })
+        });
       }
     });
-  });
+  }
   // End Section 2
 
   // Section 3: Ca sĩ nổi bật
   const dataSection3: any[] = [];
-  const singerRef = ref(dbFirebase, '/singers/');
-  onValue(singerRef, (items) => {
-    items.forEach(item => {
+  const singerSnapshotRef = await get(ref(dbFirebase, '/singers/'));
+  if (singerSnapshotRef.exists()) {
+    singerSnapshotRef.forEach(item => {
       const key = item.key;
       const data = item.val();
       if (dataSection3.length < 5) {
@@ -80,10 +88,10 @@ export default function HomePage() {
           title: data.title,
           description: data.description,
           link: `/singers/${key}`
-        })
+        });
       }
     });
-  });
+  }
   // End Section 3
 
   return (
