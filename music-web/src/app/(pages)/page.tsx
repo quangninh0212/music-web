@@ -97,20 +97,20 @@ export default async function HomePage() {
   return (
     <>
       {/* Section 1 */}
-      <div className="flex items-start mb-[30px] gap-[20px]">
+      <div className="flex flex-col lg:flex-row items-start mb-[30px] gap-[20px]">
         <div
-          className="bg-no-repeat bg-cover w-[534px] flex items-center rounded-[15px]"
+          className="bg-no-repeat bg-cover w-full lg:w-[50%] xl:w-[534px] flex items-center rounded-[15px] shrink-0"
           style={{ backgroundImage: "url('/demo/bg-1.png')" }}
         >
-          <div className="ml-[30px] mr-[34px] flex-1">
-            <div className="font-[700] text-[32px] text-[#FFFFFF]">
+          <div className="ml-[20px] sm:ml-[30px] mr-[15px] sm:mr-[34px] flex-1 py-[25px]">
+            <div className="font-[700] text-[26px] sm:text-[32px] text-[#FFFFFF] leading-tight">
               Nhạc EDM
             </div>
-            <div className="font-[500] text-[14px] text-[#FFFFFF] mt-[6px]">
+            <div className="font-[500] text-[12px] sm:text-[14px] text-[#FFFFFF] mt-[8px]">
               Top 100 Nhạc Electronic/Dance Âu Mỹ là danh sách 100 ca khúc hot nhất hiện tại của thể loại Top 100 Nhạc Electronic/Dance Âu Mỹ
             </div>
           </div>
-          <div className="w-[215px] aspect-[215.52/321] mr-[24px] mt-[40px]">
+          <div className="w-[120px] sm:w-[180px] md:w-[215px] aspect-[215.52/321] mr-[15px] sm:mr-[24px] mt-[30px] sm:mt-[40px] shrink-0">
             <img
               src="/demo/image-2.png"
               alt="Pexels Photo by Eric Esma"
@@ -118,7 +118,7 @@ export default async function HomePage() {
             />
           </div>
         </div>
-        <div className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0 w-full">
           <Title title="Nghe Nhiều" />
           <div className="grid grid-cols-1 gap-[9px]">
             {dataSection1.map((item, index) => (
@@ -131,7 +131,7 @@ export default async function HomePage() {
       {/* Section 2: Danh mục nổi bật */}
       <div className="mb-[30px]">
         <Title title="Danh Mục Nổi Bật" />
-        <div className="grid grid-cols-5 gap-[20px]">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-[15px] md:gap-[20px]">
           {dataSection2.map((item, index) => (
             <CardItem key={index} item={item} />
           ))}
@@ -141,7 +141,7 @@ export default async function HomePage() {
       {/* Section 3: Ca sĩ nổi bật */}
       <div className="mb-[30px]">
         <Title title="Ca Sĩ Nổi Bật" />
-        <div className="grid grid-cols-5 gap-[20px]">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-[15px] md:gap-[20px]">
           {dataSection3.map((item, index) => (
             <CardItem key={index} item={item} />
           ))}

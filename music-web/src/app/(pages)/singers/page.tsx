@@ -30,7 +30,7 @@ export default async function SingersPage() {
     <>
       <div className="mb-[30px]">
         <Title title="Danh Sách Ca Sĩ" />
-        <div className="grid grid-cols-5 gap-[20px]">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-[15px] md:gap-[20px]">
           {dataSection1.map((item, index) => (
             <CardItem key={index} item={item} />
           ))}

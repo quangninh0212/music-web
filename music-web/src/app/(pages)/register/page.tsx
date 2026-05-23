@@ -11,7 +11,7 @@ export default function RegisterPage() {
 
   return (
     <>
-      <div className="w-[500px] mx-auto mt-[60px]">
+      <div className="w-full max-w-[500px] mx-auto mt-[40px] md:mt-[60px] px-[15px] sm:px-0">
         <Title
           title="Đăng Ký Tài Khoản"
           className="text-center"

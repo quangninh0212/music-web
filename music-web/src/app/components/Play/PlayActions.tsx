@@ -46,7 +46,7 @@ export const PlayActions = () => {
           <FaBackwardStep />
         </button>
         <button 
-          className="text-[16px] text-[#FFFFFF] w-[32px] h-[32px] rounded-[50%] bg-[#00ADEF] inline-flex items-center justify-center mx-[42px] inner-button-play cursor-pointer"
+          className="text-[16px] text-[#FFFFFF] w-[32px] h-[32px] rounded-[50%] bg-[#00ADEF] inline-flex items-center justify-center mx-[15px] sm:mx-[30px] md:mx-[42px] inner-button-play cursor-pointer"
           onClick={handlePlay}
         >
           <FaPlay className="inner-icon-play"/>

@@ -50,7 +50,7 @@ export const Form = () => {
     <>
       <form
         action=""
-        className="flex flex-col items-start justify-start"
+        className="flex flex-col items-start justify-start w-full"
         onSubmit={handleLogin}
       >
         <label
