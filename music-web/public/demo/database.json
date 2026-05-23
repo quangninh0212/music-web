@@ -1,0 +1,104 @@
+{
+  "categories": {
+    "1": {
+      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400&q=80",
+      "title": "Nhạc trẻ",
+      "description": "Tổng hợp nhạc Nhạc trẻ mới nhất"
+    },
+    "2": {
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80",
+      "title": "Bolero",
+      "description": "Tổng hợp nhạc Bolero mới nhất"
+    },
+    "3": {
+      "image": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=400&q=80",
+      "title": "Remix",
+      "description": "Tổng hợp nhạc Remix mới nhất"
+    },
+    "4": {
+      "image": "https://images.unsplash.com/photo-1547350326-6b1b0f7b0a3d?w=400&q=80",
+      "title": "Hip-Hop",
+      "description": "Tổng hợp nhạc Hip-Hop mới nhất"
+    },
+    "5": {
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&q=80",
+      "title": "Latin",
+      "description": "Tổng hợp nhạc Latin mới nhất"
+    },
+    "6": {
+      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=400&q=80",
+      "title": "Acoustic",
+      "description": "Tổng hợp nhạc Acoustic mới nhất"
+    },
+    "7": {
+      "image": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400&q=80",
+      "title": "Rock",
+      "description": "Tổng hợp nhạc Rock mới nhất"
+    }
+  },
+  "singers": {
+    "1": {
+      "image": "https://images.unsplash.com/photo-1546456073-92b9f0a8d413?w=400&q=80",
+      "title": "Tăng Duy Tân",
+      "description": "Ca sĩ, nhạc sĩ người Việt Nam sinh năm 1995. Nổi tiếng với Bên Trên Tầng Lầu, Cắt Đôi Nỗi Sầu, Ngây Thơ – hiện tượng TikTok châu Á với hàng tỷ lượt xem."
+    },
+    "2": {
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+      "title": "Thành Đạt",
+      "description": "Ca sĩ nhạc trẻ Việt Nam với giọng hát trữ tình, được yêu thích qua nhiều ca khúc ballad cảm xúc."
+    },
+    "3": {
+      "image": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&q=80",
+      "title": "Cao Thái Sơn",
+      "description": "Ca sĩ Việt Nam sinh năm 1985, nổi tiếng với dòng nhạc trẻ. Được biết đến qua các hit Con Đường Mưa, Pha Lê Tím, 4 năm liên tiếp lọt Top 10 Làn Sóng Xanh."
+    },
+    "4": {
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80",
+      "title": "TLong",
+      "description": "Ca sĩ trẻ với phong cách âm nhạc độc đáo, kết hợp giữa acoustic và pop Việt hiện đại."
+    },
+    "5": {
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80",
+      "title": "Nal",
+      "description": "Ca sĩ trẻ tài năng với giọng hát ngọt ngào, nổi bật trong làng nhạc Vpop với nhiều sản phẩm âm nhạc chất lượng."
+    }
+  },
+  "songs": {
+    "1": {
+      "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&q=80",
+      "title": "Cắt Đôi Nỗi Sầu",
+      "categoryId": "1",
+      "singerId": ["1", "3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "lyric": "Cắt đôi nỗi sầu, anh buông tay cắt đôi nỗi sầu / Anh cắt đi cả bóng hình anh mang theo bên mình bấy lâu / Nỗi đau đã cạn, cơn mưa trong tim cũng đã tan / Anh bán đi mọi nỗi buồn để chẳng còn gì ngoài thanh thản",
+      "listen": 24500
+    },
+    "2": {
+      "image": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80",
+      "title": "Ngày Mai Người Ta Lấy Chồng",
+      "categoryId": "1",
+      "singerId": ["2"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "lyric": "Ngày mai người ta lấy chồng / Anh ngồi nhớ lại chuyện xưa / Nhớ câu hẹn ước đôi mình / Sao nay người bước sang ngang",
+      "listen": 20500
+    },
+    "3": {
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&q=80",
+      "title": "Tất Cả Hoặc Không Là Gì Cả",
+      "categoryId": "3",
+      "singerId": ["3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "lyric": "Tất cả hoặc không là gì cả / Em không thể yêu nửa vời / Anh cho em tất cả hay thôi / Đừng để tim em mãi chờ đợi",
+      "listen": 18800
+    },
+    "4": {
+      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=400&q=80",
+      "title": "Rượu Mừng Hóa Người Dưng",
+      "categoryId": "6",
+      "singerId": ["4", "3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "lyric": "Rượu mừng hóa người dưng / Ly rượu chạm môi mà tim đau / Nhìn em cười hạnh phúc bên người / Anh chỉ biết uống cạn nỗi đau",
+      "listen": 22800
+    }
+  }
+}

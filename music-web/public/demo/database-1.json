@@ -1,0 +1,104 @@
+{
+  "categories": {
+    "1": {
+      "image": "https://picsum.photos/seed/category-nhac-tre/600/600",
+      "title": "Nhạc trẻ",
+      "description": "Tổng hợp nhạc Nhạc trẻ mới nhất"
+    },
+    "2": {
+      "image": "https://picsum.photos/seed/category-bolero/600/600",
+      "title": "Bolero",
+      "description": "Tổng hợp nhạc Bolero mới nhất"
+    },
+    "3": {
+      "image": "https://picsum.photos/seed/category-remix/600/600",
+      "title": "Remix",
+      "description": "Tổng hợp nhạc Remix mới nhất"
+    },
+    "4": {
+      "image": "https://picsum.photos/seed/category-hip-hop/600/600",
+      "title": "Hip-Hop",
+      "description": "Tổng hợp nhạc Hip-Hop mới nhất"
+    },
+    "5": {
+      "image": "https://picsum.photos/seed/category-latin/600/600",
+      "title": "Latin",
+      "description": "Tổng hợp nhạc Latin mới nhất"
+    },
+    "6": {
+      "image": "https://picsum.photos/seed/category-acoustic/600/600",
+      "title": "Acoustic",
+      "description": "Tổng hợp nhạc Acoustic mới nhất"
+    },
+    "7": {
+      "image": "https://picsum.photos/seed/category-rock/600/600",
+      "title": "Rock",
+      "description": "Tổng hợp nhạc Rock mới nhất"
+    }
+  },
+  "singers": {
+    "1": {
+      "image": "https://picsum.photos/seed/singer-tang-duy-tan/600/600",
+      "title": "Tăng Duy Tân",
+      "description": "Ca sĩ nhạc Việt."
+    },
+    "2": {
+      "image": "https://picsum.photos/seed/singer-thanh-dat/600/600",
+      "title": "Thành Đạt",
+      "description": "Ca sĩ nhạc Việt."
+    },
+    "3": {
+      "image": "https://picsum.photos/seed/singer-cao-thai-son/600/600",
+      "title": "Cao Thái Sơn",
+      "description": "Ca sĩ nhạc Việt."
+    },
+    "4": {
+      "image": "https://picsum.photos/seed/singer-tlong/600/600",
+      "title": "TLong",
+      "description": "Ca sĩ nhạc Việt."
+    },
+    "5": {
+      "image": "https://picsum.photos/seed/singer-nal/600/600",
+      "title": "Nal",
+      "description": "Ca sĩ nhạc Việt."
+    }
+  },
+  "songs": {
+    "1": {
+      "image": "https://picsum.photos/seed/song-cat-doi-noi-sau/600/600",
+      "title": "Cắt Đôi Nỗi Sầu",
+      "categoryId": "1",
+      "singerId": ["1", "3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "lyric": "Lời bài hát đang được cập nhật.",
+      "listen": 24500
+    },
+    "2": {
+      "image": "https://picsum.photos/seed/song-ngay-mai-nguoi-ta-lay-chong/600/600",
+      "title": "Ngày Mai Người Ta Lấy Chồng",
+      "categoryId": "1",
+      "singerId": ["2"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "lyric": "Lời bài hát đang được cập nhật.",
+      "listen": 20500
+    },
+    "3": {
+      "image": "https://picsum.photos/seed/song-tat-ca-hoac-khong-la-gi-ca/600/600",
+      "title": "Tất Cả Hoặc Không Là Gì Cả",
+      "categoryId": "3",
+      "singerId": ["3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "lyric": "Lời bài hát đang được cập nhật.",
+      "listen": 18800
+    },
+    "4": {
+      "image": "https://picsum.photos/seed/song-ruou-mung-hoa-nguoi-dung/600/600",
+      "title": "Rượu Mừng Hóa Người Dưng",
+      "categoryId": "6",
+      "singerId": ["4", "3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "lyric": "Lời bài hát đang được cập nhật.",
+      "listen": 22800
+    }
+  }
+}

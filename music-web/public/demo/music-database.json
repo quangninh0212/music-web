@@ -1,0 +1,252 @@
+{
+  "categories": {
+    "1": {
+      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400&q=80",
+      "title": "Nhạc trẻ",
+      "description": "Tổng hợp nhạc Nhạc trẻ mới nhất"
+    },
+    "2": {
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80",
+      "title": "Bolero",
+      "description": "Tổng hợp nhạc Bolero mới nhất"
+    },
+    "3": {
+      "image": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=400&q=80",
+      "title": "Remix",
+      "description": "Tổng hợp nhạc Remix mới nhất"
+    },
+    "4": {
+      "image": "https://images.unsplash.com/photo-1547350326-6b1b0f7b0a3d?w=400&q=80",
+      "title": "Hip-Hop",
+      "description": "Tổng hợp nhạc Hip-Hop mới nhất"
+    },
+    "5": {
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&q=80",
+      "title": "Latin",
+      "description": "Tổng hợp nhạc Latin mới nhất"
+    },
+    "6": {
+      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=400&q=80",
+      "title": "Acoustic",
+      "description": "Tổng hợp nhạc Acoustic mới nhất"
+    },
+    "7": {
+      "image": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400&q=80",
+      "title": "Rock",
+      "description": "Tổng hợp nhạc Rock mới nhất"
+    },
+    "8": {
+      "image": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?w=400&q=80",
+      "title": "Ballad",
+      "description": "Tổng hợp nhạc Ballad mới nhất"
+    },
+    "9": {
+      "image": "https://images.unsplash.com/photo-1526327760257-75f515c74478?w=400&q=80",
+      "title": "EDM",
+      "description": "Tổng hợp nhạc EDM mới nhất"
+    },
+    "10": {
+      "image": "https://images.unsplash.com/photo-1470019693664-1d202d2c0907?w=400&q=80",
+      "title": "Indie",
+      "description": "Tổng hợp nhạc Indie mới nhất"
+    }
+  },
+  "singers": {
+    "1": {
+      "image": "https://images.unsplash.com/photo-1546456073-92b9f0a8d413?w=400&q=80",
+      "title": "Tăng Duy Tân",
+      "description": "Ca sĩ, nhạc sĩ người Việt Nam sinh năm 1995. Nổi tiếng với Bên Trên Tầng Lầu, Cắt Đôi Nỗi Sầu, Ngây Thơ – hiện tượng TikTok châu Á với hàng tỷ lượt xem."
+    },
+    "2": {
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+      "title": "Thành Đạt",
+      "description": "Ca sĩ nhạc trẻ Việt Nam với giọng hát trữ tình, được yêu thích qua nhiều ca khúc ballad cảm xúc sâu lắng."
+    },
+    "3": {
+      "image": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&q=80",
+      "title": "Cao Thái Sơn",
+      "description": "Ca sĩ Việt Nam sinh năm 1985, nổi tiếng với dòng nhạc trẻ. Được biết đến qua các hit Con Đường Mưa, Pha Lê Tím, 4 năm liên tiếp lọt Top 10 Làn Sóng Xanh."
+    },
+    "4": {
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80",
+      "title": "TLong",
+      "description": "Ca sĩ trẻ với phong cách âm nhạc độc đáo, kết hợp giữa acoustic và pop Việt hiện đại, sở hữu chất giọng đặc trưng khó lẫn."
+    },
+    "5": {
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80",
+      "title": "Nal",
+      "description": "Ca sĩ trẻ tài năng với giọng hát ngọt ngào, nổi bật trong làng nhạc Vpop với nhiều sản phẩm âm nhạc chất lượng."
+    },
+    "6": {
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80",
+      "title": "Hòa Minzy",
+      "description": "Ca sĩ, diễn viên Việt Nam sinh năm 1995. Nổi tiếng với Không Làm Khó Nhau, Bật Tình Yêu Lên, từng đoạt giải Quán quân Giọng Hát Việt 2014."
+    },
+    "7": {
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80",
+      "title": "HIEUTHUHAI",
+      "description": "Rapper, ca sĩ trẻ thuộc thế hệ gen Z, nổi bật với phong cách Hip-Hop mang hơi thở đường phố đương đại Việt Nam."
+    },
+    "8": {
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&q=80",
+      "title": "Văn Mai Hương",
+      "description": "Ca sĩ sinh năm 1992, từng đoạt Á quân Vietnam Idol 2010. Nổi bật với giọng hát nội lực, các hit Martini, Đại Minh Tinh."
+    },
+    "9": {
+      "image": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400&q=80",
+      "title": "Mỹ Tâm",
+      "description": "Nữ hoàng nhạc pop Việt Nam, sở hữu hàng loạt hit vượt thời gian như Đừng Nói Xa Nhau, Yêu Là Tha Thứ và giọng hát đặc trưng đầy cảm xúc."
+    },
+    "10": {
+      "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&q=80",
+      "title": "Sơn Tùng M-TP",
+      "description": "Nghệ sĩ đa tài – ca sĩ, nhạc sĩ, producer sinh năm 1994. Biểu tượng Vpop với hàng loạt hit như Nơi Này Có Anh, Chạy Ngay Đi, hàng trăm triệu lượt xem YouTube."
+    }
+  },
+  "songs": {
+    "1": {
+      "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&q=80",
+      "title": "Cắt Đôi Nỗi Sầu",
+      "categoryId": "1",
+      "singerId": ["1", "3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "lyric": "Verse:\nCắt đôi nỗi sầu anh buông tay\nCắt đi cả bóng hình mang bấy lâu\nNỗi đau đã cạn cơn mưa trong tim\nAnh bán đi mọi nỗi buồn thanh thản\n\nPre:\nEm ơi anh muốn\nMỗi tối đến anh không phải thất tình\nMuốn quên một bóng hình em để lại trong tim\n\nChorus:\nAnh đã thức thức xuyên đêm\nAnh đã cố gắng để quên em\nNhưng anh biết trong con tim anh không đành\nMàn đêm xuống muốn buông tay\nSầu giăng kín nỗi nhớ đong đầy\nAnh đang chết dần ngày từng ngày em ơi",
+      "listen": 24500
+    },
+    "2": {
+      "image": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80",
+      "title": "Ngày Mai Người Ta Lấy Chồng",
+      "categoryId": "1",
+      "singerId": ["2"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "lyric": "Verse:\nNgày mai người ta lấy chồng\nAnh ngồi nhớ lại chuyện xưa\nNhớ câu hẹn ước đôi mình\nSao nay người bước sang ngang\n\nPre:\nThôi thì mình chúc em\nMãi mãi hạnh phúc bên người\nDù lòng anh đau\nCũng phải cười tiễn em đi\n\nChorus:\nNgày mai người ta lấy chồng rồi\nAnh một mình ngồi đây lặng thôi\nNhớ những ngày mình còn bên nhau\nGiờ chỉ còn lại nỗi đau\nNgày mai hoa cưới nở đầy sân\nAnh đứng xa nhìn mà lòng ngân\nYêu mà không được thì thôi\nĐành chúc em mãi vui nơi trời",
+      "listen": 20500
+    },
+    "3": {
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&q=80",
+      "title": "Tất Cả Hoặc Không Là Gì Cả",
+      "categoryId": "3",
+      "singerId": ["3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "lyric": "Verse:\nEm nói yêu anh mà lòng vẫn còn vương\nBóng dáng ai kia chưa xóa nhòa\nAnh đứng giữa ngã tư không biết chọn đường\nTình yêu này có thật hay không\n\nPre:\nNếu em yêu thật lòng\nThì hãy buông tay người cũ đi\nAnh không thể chờ mãi\nMột trái tim chia đôi\n\nChorus:\nTất cả hoặc không là gì cả\nEm không thể yêu anh nửa vời\nHoặc là em chọn anh thật sự\nHoặc là ta đường ai nấy đi\nAnh cần một tình yêu trọn vẹn\nKhông phải tình yêu đắp vá qua ngày\nTất cả hoặc không là gì cả\nEm hãy nghĩ thật kỹ đêm nay",
+      "listen": 18800
+    },
+    "4": {
+      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=400&q=80",
+      "title": "Rượu Mừng Hóa Người Dưng",
+      "categoryId": "6",
+      "singerId": ["4", "3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "lyric": "Verse:\nLy rượu này mừng em bước sang trang mới\nAnh cạn chén một mình không ai hay\nNhìn em cười rạng rỡ bên người ấy\nLòng anh se lại chẳng nói được lời\n\nPre:\nRượu mừng chạm môi mà đắng cay\nNụ cười gắng gượng che đi nỗi đau này\nBạn bè hỏi sao anh trầm lặng vậy\nBiết nói sao khi tim đang vỡ tan\n\nChorus:\nRượu mừng hóa người dưng\nĐâu ngờ ly rượu này lại khóc\nMừng em hạnh phúc mà tim rướm máu\nNgười yêu hóa người dưng từ đây\nCụng ly rồi quay đi giấu mặt\nĐể nước mắt không rơi trước mặt em\nRượu mừng hóa nỗi đau không tên\nKhông ai biết chỉ mình anh biết thôi",
+      "listen": 22800
+    },
+    "5": {
+      "image": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=400&q=80",
+      "title": "Bên Trên Tầng Lầu",
+      "categoryId": "1",
+      "singerId": ["1"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+      "lyric": "Verse:\nNíu ngàn lời cũng không ngăn được\nBàn chân bước đi không báo trước\nCó những điều cất riêng trong lòng\nGiờ bốn vách ngăn cùng cô phòng\nTrốn chạy rồi hàn huyên với men\nCứ thế kết thân cùng ánh đèn\n\nPre:\nRời xa lòng đau chết trong cơn u sầu\nLiệu rằng tình đời ai sẽ thấu\nDĩ vãng xưa vẫn in sâu trong đầu\n\nChorus:\nThời gian không thể xóa nhòa đôi ta\nCó chăng chỉ là mờ phai đi theo tháng năm\nRồi khi tỉnh giấc mới chợt nhận ra\nThật quá khó để quên đi một người\nMàn đêm u tối bao trùm không gian\nNói thay tiếng lòng này từ lâu đã vỡ tan\nThì ra duyên kiếp để mình gặp nhau\nDạy nhau tốt hơn xong dành lại cho người sau",
+      "listen": 53000
+    },
+    "6": {
+      "image": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?w=400&q=80",
+      "title": "Không Làm Khó Nhau",
+      "categoryId": "8",
+      "singerId": ["6"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+      "lyric": "Verse:\nThôi chia tay nhé đừng níu kéo mãi\nDù lòng ai cũng đau\nTa đã từng có nhau thật đẹp\nNhưng tình duyên đã hết từ lâu\n\nPre:\nĐừng để nước mắt rơi thêm nữa\nĐừng để lòng đau thêm\nHãy để nhau đi trong bình yên\nKhông oán trách không hờn giận thêm\n\nChorus:\nKhông làm khó nhau khi đã thôi yêu\nKhông nên giữ lại những gì không còn\nKhông làm khó nhau dù tim còn đau\nCứ buông tay nhau nhẹ nhàng mà đi\nCảm ơn em đã cho anh một thời\nDù ngắn ngủi nhưng thật đẹp đôi ta\nKhông làm khó nhau là điều cuối cùng\nAnh có thể làm được cho em",
+      "listen": 31200
+    },
+    "7": {
+      "image": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=400&q=80",
+      "title": "Không Thể Say",
+      "categoryId": "4",
+      "singerId": ["7"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+      "lyric": "Verse:\nUống cạn ly này rồi lại rót thêm\nNhưng sao vẫn tỉnh mà lòng vẫn đau\nNhớ về em những đêm dài cô đơn\nRượu đắng hay lòng đắng hơn em ơi\n\nPre:\nCứ tưởng rằng quên được\nCứ tưởng rằng thôi được\nMà sao hình bóng em\nVẫn hiện về trong men\n\nChorus:\nKhông thể say dù uống mãi\nKhông thể quên dù cố gắng hoài\nCứ nhắm mắt lại là thấy em\nNụ cười em cứ ám ảnh mãi thôi\nRượu chẳng làm tim nguôi ngoai\nChỉ làm nỗi nhớ thêm dài thêm sâu\nKhông thể say không thể quên\nKhông thể sống mà không có em",
+      "listen": 41800
+    },
+    "8": {
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80",
+      "title": "Chuyện Đôi Ta",
+      "categoryId": "2",
+      "singerId": ["9"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+      "lyric": "Verse:\nNgày xưa mình hẹn nhau trọn đời\nNay sao mình lại đứng hai nơi\nGió đưa mây trôi về cuối trời\nTình ta cũng tan theo mây trôi\n\nPre:\nNhớ những chiều mưa cùng che ô\nNhớ những đêm khuya cùng ngắm sao\nGiờ chỉ còn một mình tôi thôi\nOm nỗi nhớ em suốt đêm dài\n\nChorus:\nChuyện đôi ta giờ chỉ còn là kỷ niệm\nNhư giấc mơ đẹp tan theo buổi sáng\nChuyện đôi ta dẫu biết không thể tiếp\nVẫn xin trời cho gặp em một lần\nĐể nói rằng anh vẫn còn yêu em\nDù tháng năm có làm mình xa nhau\nChuyện đôi ta khép lại trong nước mắt\nNhưng mãi còn trong trái tim anh đây",
+      "listen": 27600
+    },
+    "9": {
+      "image": "https://images.unsplash.com/photo-1526327760257-75f515c74478?w=400&q=80",
+      "title": "Ngây Thơ (Phong Max Remix)",
+      "categoryId": "3",
+      "singerId": ["1"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+      "lyric": "Verse:\nEm ngây thơ như ánh nắng ban mai\nChạm vào tim anh từ cái nhìn đầu tiên\nEm không biết rằng mình đã làm\nTrái tim anh này rung lên không yên\n\nPre:\nAnh muốn nói yêu em\nMà lời cứ vướng trong cổ\nNhìn em cười thật tươi\nAnh chỉ biết ngẩn ngơ\n\nChorus:\nEm ngây thơ trong từng ánh mắt nhìn\nMà sao anh cứ mãi bâng khuâng\nEm bước đi như gió như mây trôi\nKéo theo hồn anh cùng bay theo\nNgây thơ ơi ngây thơ\nĐừng để anh yêu đơn phương mãi\nNgây thơ ơi ngây thơ\nHãy quay nhìn anh một lần thôi",
+      "listen": 62400
+    },
+    "10": {
+      "image": "https://images.unsplash.com/photo-1470019693664-1d202d2c0907?w=400&q=80",
+      "title": "Lạc Trôi",
+      "categoryId": "10",
+      "singerId": ["10"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+      "lyric": "Verse:\nLạc trôi theo từng cơn gió\nTa lạc lối giữa chốn vô thường\nTìm đâu ra một bờ yên ổn\nKhi lòng ta mãi còn vấn vương\n\nPre:\nMây trắng bay về đâu cuối trời\nLòng ta cứ mãi trôi vô nơi\nTa gọi tên nhau trong gió thổi\nMà tiếng vọng lại chỉ cô đơn thôi\n\nChorus:\nLạc trôi lạc trôi theo dòng thời gian\nTa tìm nhau mà mãi chẳng thấy nhau\nLạc trôi lạc trôi trong cõi mênh mang\nChỉ có tiếng lòng vọng mãi không thôi\nDù xa cách muôn trùng núi sông\nDù tháng năm có phôi pha mòn\nTa vẫn nhớ một người đã đến\nRồi mang đi hết tim ta theo",
+      "listen": 38900
+    },
+    "11": {
+      "image": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?w=400&q=80",
+      "title": "Martini",
+      "categoryId": "8",
+      "singerId": ["8"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3",
+      "lyric": "Verse:\nMột mình ngồi đây với ly cocktail\nNhìn ánh đèn mờ ảo nhớ đến anh\nNhạc jazz nhẹ nhàng vang lên trong đêm\nLòng em lại xao xuyến khó bình yên\n\nPre:\nMuốn gọi cho anh mà thôi\nSố điện thoại ấy xóa rồi\nThôi để tình cũ ngủ yên\nEm cứ ngồi đây một mình\n\nChorus:\nMartini đắng như lòng em đêm nay\nNhớ anh nhiều mà chẳng dám gọi thêm\nMartini cay như nước mắt chực rơi\nThương mình cô đơn giữa chốn đông người\nCạn ly này rồi thôi quên đi nhé\nTình cũ rồi cũng phải nhạt phai thôi\nMartini đắng nhưng em vẫn uống\nVì đắng hơn là nhớ một người",
+      "listen": 29300
+    },
+    "12": {
+      "image": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400&q=80",
+      "title": "Chạy Ngay Đi",
+      "categoryId": "1",
+      "singerId": ["10"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3",
+      "lyric": "Verse:\nAnh biết em chưa bao giờ thật lòng\nNhững lời yêu thương chỉ là dối lừa\nAnh giả vờ tin vì muốn có em\nRồi nhận ra mình chỉ là trò chơi\n\nPre:\nThôi đừng ngoái nhìn lại nữa\nChạy đi xa khỏi nơi này\nĐừng để trái tim mềm yếu\nKéo em quay lại vòng tay ấy\n\nChorus:\nChạy ngay đi đừng nhìn lại\nTình yêu kia chỉ là cạm bẫy\nChạy ngay đi càng xa càng tốt\nĐừng để anh kịp níu chân em\nEm xứng đáng được yêu thật lòng\nKhông phải tình yêu nhuốm màu đau thương\nChạy ngay đi về phía ánh sáng\nTìm lấy hạnh phúc em thật sự cần",
+      "listen": 88500
+    },
+    "13": {
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&q=80",
+      "title": "Despacito (Cover Việt)",
+      "categoryId": "5",
+      "singerId": ["3"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3",
+      "lyric": "Verse:\nEm như ánh nắng buổi sớm mai\nSưởi ấm trái tim anh từng ngày\nĐiệu nhạc Latin ngân vang lên\nRủ em cùng anh bước vào khúc nhạc tình\n\nPre:\nDe des pa ci to\nAnh muốn được bên em chậm thôi\nTừng khoảnh khắc bên nhau\nAnh muốn tận hưởng mãi\n\nChorus:\nChậm thôi em ơi chậm thôi\nĐể anh được ngắm nhìn em lâu hơn\nĐiệu nhảy này dẫn lối chúng mình\nSay trong giai điệu tình yêu nồng say\nDespacito theo nhịp tim ta\nHòa cùng tiếng nhạc giữa đêm hè\nChậm thôi chậm thôi em nhé\nĐể tình yêu này đong đầy mãi thôi",
+      "listen": 19700
+    },
+    "14": {
+      "image": "https://images.unsplash.com/photo-1547350326-6b1b0f7b0a3d?w=400&q=80",
+      "title": "Bài Rap Tâm Sự",
+      "categoryId": "4",
+      "singerId": ["7"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3",
+      "lyric": "Verse:\nNgày qua ngày tao cứ mãi loay hoay\nTìm kiếm bản thân giữa thành phố xô bồ này\nBố mẹ hỏi con tính làm gì với cuộc đời\nTao chỉ biết đây là con đường tao muốn đi thôi\n\nHook:\nRap là máu chảy trong huyết quản\nLà tiếng lòng tao nói thẳng không cần giấu\nDù khó khăn dù ai không tin tưởng\nTao vẫn đứng đây và vẫn tiếp tục rap\n\nChorus:\nĐây là câu chuyện của tao\nKhông hoàn hảo nhưng là thật\nMỗi vần thơ mỗi nhịp beat\nLà một phần đời tao đã sống\nBài rap tâm sự gửi tới đời\nCho ai đang lạc lối như tao\nHãy cứ tin vào chính mình\nRồi một ngày ta sẽ tới đích",
+      "listen": 33600
+    },
+    "15": {
+      "image": "https://images.unsplash.com/photo-1526327760257-75f515c74478?w=400&q=80",
+      "title": "Nơi Này Có Anh",
+      "categoryId": "9",
+      "singerId": ["10"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3",
+      "lyric": "Verse:\nEm ở đâu trong vô vàn người kia\nAnh tìm em mãi giữa dòng đời xô đẩy\nMỗi khi nhớ em ánh đèn thành phố\nCứ lung linh như ánh mắt em ngày nào\n\nPre:\nAnh muốn nói với em rằng\nDù xa cách muôn trùng\nNơi này vẫn có anh\nLuôn chờ đợi em về\n\nChorus:\nNơi này có anh luôn chờ em\nDù thời gian có trôi qua\nNơi này có anh vẫn nhớ em\nTừng khoảnh khắc ta đã có\nEm cứ đi theo đường em chọn\nAnh ở đây cổ vũ em mỗi ngày\nNơi này có anh mãi mãi thôi\nEm muốn quay về anh vẫn đây",
+      "listen": 95200
+    },
+    "16": {
+      "image": "https://images.unsplash.com/photo-1470019693664-1d202d2c0907?w=400&q=80",
+      "title": "Tự Nhiên Buồn",
+      "categoryId": "10",
+      "singerId": ["5"],
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3",
+      "lyric": "Verse:\nTự nhiên buồn không biết tại vì sao\nNgồi một mình nhìn mưa rơi bên ngoài\nChẳng có chuyện gì mà lòng cứ nặng trĩu\nNhư thiếu gì đó mà chẳng biết là gì\n\nPre:\nCó những nỗi buồn không tên\nCứ ghé thăm ta bất chợt\nKhông cần lý do không cần duyên cớ\nChỉ cần một mình một đêm\n\nChorus:\nTự nhiên buồn tự nhiên muốn khóc\nTự nhiên thấy cô đơn quá đỗi\nTự nhiên nhớ những ngày có người\nBên cạnh ta trong những đêm buồn\nThôi thì cứ buồn một chút cũng được\nBuồn rồi lại vui ta lại tiếp tục\nTự nhiên buồn tự nhiên lại thôi\nRồi mai lại thấy đời thật đẹp thôi",
+      "listen": 26100
+    }
+  }
+}
